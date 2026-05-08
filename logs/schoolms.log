@@ -1,0 +1,453 @@
+2026-04-28 17:11:09 [main] INFO  com.codegnan.SchoolmsApplication - Starting SchoolmsApplication using Java 17.0.16 with PID 10456 (D:\SpringBootParctices\schoolms\target\classes started by Dilli Babu in D:\SpringBootParctices\schoolms)
+2026-04-28 17:11:09 [main] INFO  com.codegnan.SchoolmsApplication - No active profile set, falling back to 1 default profile: "default"
+2026-04-28 17:11:11 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-04-28 17:11:11 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 103 ms. Found 4 JPA repository interfaces.
+2026-04-28 17:11:12 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-04-28 17:11:12 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-04-28 17:11:12 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.20]
+2026-04-28 17:11:12 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-04-28 17:11:12 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 2868 ms
+2026-04-28 17:11:12 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-04-28 17:11:12 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.4.4.Final
+2026-04-28 17:11:12 [main] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-04-28 17:11:13 [main] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-04-28 17:11:13 [main] INFO  com.zaxxer.hikari.HikariDataSource - SchoolMSHikariPool - Starting...
+2026-04-28 17:11:13 [main] INFO  com.zaxxer.hikari.pool.HikariPool - SchoolMSHikariPool - Added connection com.mysql.cj.jdbc.ConnectionImpl@1e50eb3f
+2026-04-28 17:11:13 [main] INFO  com.zaxxer.hikari.HikariDataSource - SchoolMSHikariPool - Start completed.
+2026-04-28 17:11:13 [main] WARN  org.hibernate.orm.deprecation - HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-04-28 17:11:15 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-04-28 17:11:15 [main] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-04-28 17:11:15 [main] INFO  o.s.d.j.r.query.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-04-28 17:11:16 [main] WARN  o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'markController' defined in file [D:\SpringBootParctices\schoolms\target\classes\com\codegnan\controller\MarkController.class]: Unsatisfied dependency expressed through constructor parameter 0: Error creating bean with name 'markServiceImpl' defined in file [D:\SpringBootParctices\schoolms\target\classes\com\codegnan\service\impl\MarkServiceImpl.class]: Unsatisfied dependency expressed through constructor parameter 2: No qualifying bean of type 'com.codegnan.service.SubjectService' available: expected at least 1 bean which qualifies as autowire candidate. Dependency annotations: {}
+2026-04-28 17:11:16 [main] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-04-28 17:11:16 [main] INFO  com.zaxxer.hikari.HikariDataSource - SchoolMSHikariPool - Shutdown initiated...
+2026-04-28 17:11:16 [main] INFO  com.zaxxer.hikari.HikariDataSource - SchoolMSHikariPool - Shutdown completed.
+2026-04-28 17:11:16 [main] INFO  o.a.catalina.core.StandardService - Stopping service [Tomcat]
+2026-04-28 17:11:16 [main] INFO  o.s.b.a.l.ConditionEvaluationReportLogger - 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-04-28 17:11:16 [main] ERROR o.s.b.d.LoggingFailureAnalysisReporter - 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Parameter 2 of constructor in com.codegnan.service.impl.MarkServiceImpl required a bean of type 'com.codegnan.service.SubjectService' that could not be found.
+
+
+Action:
+
+Consider defining a bean of type 'com.codegnan.service.SubjectService' in your configuration.
+
+2026-04-28 17:11:25 [main] INFO  com.codegnan.SchoolmsApplication - Starting SchoolmsApplication using Java 17.0.16 with PID 4560 (D:\SpringBootParctices\schoolms\target\classes started by Dilli Babu in D:\SpringBootParctices\schoolms)
+2026-04-28 17:11:25 [main] INFO  com.codegnan.SchoolmsApplication - No active profile set, falling back to 1 default profile: "default"
+2026-04-28 17:11:26 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-04-28 17:11:26 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 75 ms. Found 4 JPA repository interfaces.
+2026-04-28 17:11:27 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-04-28 17:11:27 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-04-28 17:11:27 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.20]
+2026-04-28 17:11:27 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-04-28 17:11:27 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 2263 ms
+2026-04-28 17:11:28 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-04-28 17:11:28 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.4.4.Final
+2026-04-28 17:11:28 [main] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-04-28 17:11:28 [main] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-04-28 17:11:28 [main] INFO  com.zaxxer.hikari.HikariDataSource - SchoolMSHikariPool - Starting...
+2026-04-28 17:11:28 [main] INFO  com.zaxxer.hikari.pool.HikariPool - SchoolMSHikariPool - Added connection com.mysql.cj.jdbc.ConnectionImpl@40ddf339
+2026-04-28 17:11:28 [main] INFO  com.zaxxer.hikari.HikariDataSource - SchoolMSHikariPool - Start completed.
+2026-04-28 17:11:28 [main] WARN  org.hibernate.orm.deprecation - HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-04-28 17:11:29 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-04-28 17:11:29 [main] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-04-28 17:11:30 [main] INFO  o.s.d.j.r.query.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-04-28 17:11:30 [main] WARN  o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'markController' defined in file [D:\SpringBootParctices\schoolms\target\classes\com\codegnan\controller\MarkController.class]: Unsatisfied dependency expressed through constructor parameter 0: Error creating bean with name 'markServiceImpl' defined in file [D:\SpringBootParctices\schoolms\target\classes\com\codegnan\service\impl\MarkServiceImpl.class]: Unsatisfied dependency expressed through constructor parameter 2: No qualifying bean of type 'com.codegnan.service.SubjectService' available: expected at least 1 bean which qualifies as autowire candidate. Dependency annotations: {}
+2026-04-28 17:11:30 [main] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-04-28 17:11:30 [main] INFO  com.zaxxer.hikari.HikariDataSource - SchoolMSHikariPool - Shutdown initiated...
+2026-04-28 17:11:30 [main] INFO  com.zaxxer.hikari.HikariDataSource - SchoolMSHikariPool - Shutdown completed.
+2026-04-28 17:11:30 [main] INFO  o.a.catalina.core.StandardService - Stopping service [Tomcat]
+2026-04-28 17:11:31 [main] INFO  o.s.b.a.l.ConditionEvaluationReportLogger - 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-04-28 17:11:31 [main] ERROR o.s.b.d.LoggingFailureAnalysisReporter - 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Parameter 2 of constructor in com.codegnan.service.impl.MarkServiceImpl required a bean of type 'com.codegnan.service.SubjectService' that could not be found.
+
+
+Action:
+
+Consider defining a bean of type 'com.codegnan.service.SubjectService' in your configuration.
+
+2026-04-28 17:33:58 [main] INFO  com.codegnan.SchoolmsApplication - Starting SchoolmsApplication using Java 17.0.16 with PID 19868 (D:\SpringBootParctices\schoolms\target\classes started by Dilli Babu in D:\SpringBootParctices\schoolms)
+2026-04-28 17:33:58 [main] INFO  com.codegnan.SchoolmsApplication - No active profile set, falling back to 1 default profile: "default"
+2026-04-28 17:33:59 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-04-28 17:33:59 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 77 ms. Found 4 JPA repository interfaces.
+2026-04-28 17:34:00 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-04-28 17:34:00 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-04-28 17:34:00 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.20]
+2026-04-28 17:34:00 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-04-28 17:34:00 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 2372 ms
+2026-04-28 17:34:01 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-04-28 17:34:01 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.4.4.Final
+2026-04-28 17:34:01 [main] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-04-28 17:34:01 [main] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-04-28 17:34:01 [main] INFO  com.zaxxer.hikari.HikariDataSource - SchoolMSHikariPool - Starting...
+2026-04-28 17:34:01 [main] INFO  com.zaxxer.hikari.pool.HikariPool - SchoolMSHikariPool - Added connection com.mysql.cj.jdbc.ConnectionImpl@409395b9
+2026-04-28 17:34:01 [main] INFO  com.zaxxer.hikari.HikariDataSource - SchoolMSHikariPool - Start completed.
+2026-04-28 17:34:02 [main] WARN  org.hibernate.orm.deprecation - HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-04-28 17:34:03 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-04-28 17:34:03 [main] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-04-28 17:34:03 [main] INFO  o.s.d.j.r.query.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-04-28 17:34:04 [main] WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-04-28 17:34:06 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 1 endpoint(s) beneath base path '/actuator'
+2026-04-28 17:34:06 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path ''
+2026-04-28 17:34:06 [main] INFO  com.codegnan.SchoolmsApplication - Started SchoolmsApplication in 8.501 seconds (process running for 9.355)
+2026-04-28 17:34:06 [RMI TCP Connection(4)-127.0.0.1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-04-28 17:34:06 [RMI TCP Connection(4)-127.0.0.1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-04-28 17:34:06 [RMI TCP Connection(4)-127.0.0.1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+2026-04-28 17:44:39 [http-nio-8080-exec-1] INFO  c.c.controller.StudentController - POST /api/students
+2026-04-28 17:44:39 [http-nio-8080-exec-1] INFO  c.c.service.impl.StudentServiceImpl - Creating new student: Aarav Sharma
+2026-04-28 17:44:39 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL - 
+    insert 
+    into
+        student
+        (enrollment_year, first_name, last_name) 
+    values
+        (?, ?, ?)
+2026-04-28 17:44:40 [http-nio-8080-exec-1] INFO  c.c.service.impl.StudentServiceImpl - Student created with id: 1
+2026-04-28 17:45:20 [main] INFO  com.codegnan.SchoolmsApplication - Starting SchoolmsApplication using Java 17.0.16 with PID 13980 (D:\SpringBootParctices\schoolms\target\classes started by Dilli Babu in D:\SpringBootParctices\schoolms)
+2026-04-28 17:45:20 [main] INFO  com.codegnan.SchoolmsApplication - No active profile set, falling back to 1 default profile: "default"
+2026-04-28 17:45:21 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-04-28 17:45:21 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 94 ms. Found 4 JPA repository interfaces.
+2026-04-28 17:45:22 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-04-28 17:45:22 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-04-28 17:45:22 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.20]
+2026-04-28 17:45:22 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-04-28 17:45:22 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 2284 ms
+2026-04-28 17:45:22 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-04-28 17:45:22 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.4.4.Final
+2026-04-28 17:45:22 [main] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-04-28 17:45:23 [main] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-04-28 17:45:23 [main] INFO  com.zaxxer.hikari.HikariDataSource - SchoolMSHikariPool - Starting...
+2026-04-28 17:45:23 [main] INFO  com.zaxxer.hikari.pool.HikariPool - SchoolMSHikariPool - Added connection com.mysql.cj.jdbc.ConnectionImpl@4e9ea32f
+2026-04-28 17:45:23 [main] INFO  com.zaxxer.hikari.HikariDataSource - SchoolMSHikariPool - Start completed.
+2026-04-28 17:45:23 [main] WARN  org.hibernate.orm.deprecation - HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-04-28 17:45:24 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-04-28 17:45:24 [main] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-04-28 17:45:25 [main] INFO  o.s.d.j.r.query.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-04-28 17:45:26 [main] WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-04-28 17:45:27 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 1 endpoint(s) beneath base path '/actuator'
+2026-04-28 17:45:27 [main] WARN  o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'webServerStartStop'
+2026-04-28 17:45:27 [main] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-04-28 17:45:27 [main] INFO  com.zaxxer.hikari.HikariDataSource - SchoolMSHikariPool - Shutdown initiated...
+2026-04-28 17:45:27 [main] INFO  com.zaxxer.hikari.HikariDataSource - SchoolMSHikariPool - Shutdown completed.
+2026-04-28 17:45:27 [main] INFO  o.s.b.a.l.ConditionEvaluationReportLogger - 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-04-28 17:45:27 [main] ERROR o.s.b.d.LoggingFailureAnalysisReporter - 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Web server failed to start. Port 8080 was already in use.
+
+Action:
+
+Identify and stop the process that's listening on port 8080 or configure this application to listen on another port.
+
+2026-04-28 17:45:52 [RMI TCP Connection(19)-127.0.0.1] INFO  o.s.b.a.SpringApplicationAdminMXBeanRegistrar$SpringApplicationAdmin - Application shutdown requested.
+2026-04-28 17:45:52 [RMI TCP Connection(19)-127.0.0.1] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-04-28 17:45:52 [RMI TCP Connection(19)-127.0.0.1] INFO  com.zaxxer.hikari.HikariDataSource - SchoolMSHikariPool - Shutdown initiated...
+2026-04-28 17:45:52 [RMI TCP Connection(19)-127.0.0.1] INFO  com.zaxxer.hikari.HikariDataSource - SchoolMSHikariPool - Shutdown completed.
+2026-04-28 17:46:02 [main] INFO  com.codegnan.SchoolmsApplication - Starting SchoolmsApplication using Java 17.0.16 with PID 6744 (D:\SpringBootParctices\schoolms\target\classes started by Dilli Babu in D:\SpringBootParctices\schoolms)
+2026-04-28 17:46:02 [main] INFO  com.codegnan.SchoolmsApplication - No active profile set, falling back to 1 default profile: "default"
+2026-04-28 17:46:03 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-04-28 17:46:03 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 64 ms. Found 4 JPA repository interfaces.
+2026-04-28 17:46:04 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-04-28 17:46:04 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-04-28 17:46:04 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.20]
+2026-04-28 17:46:04 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-04-28 17:46:04 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1749 ms
+2026-04-28 17:46:04 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-04-28 17:46:04 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.4.4.Final
+2026-04-28 17:46:04 [main] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-04-28 17:46:04 [main] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-04-28 17:46:04 [main] INFO  com.zaxxer.hikari.HikariDataSource - SchoolMSHikariPool - Starting...
+2026-04-28 17:46:05 [main] INFO  com.zaxxer.hikari.pool.HikariPool - SchoolMSHikariPool - Added connection com.mysql.cj.jdbc.ConnectionImpl@4ec27c4c
+2026-04-28 17:46:05 [main] INFO  com.zaxxer.hikari.HikariDataSource - SchoolMSHikariPool - Start completed.
+2026-04-28 17:46:05 [main] WARN  org.hibernate.orm.deprecation - HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-04-28 17:46:05 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-04-28 17:46:05 [main] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-04-28 17:46:06 [main] INFO  o.s.d.j.r.query.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-04-28 17:46:07 [main] WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-04-28 17:46:07 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 1 endpoint(s) beneath base path '/actuator'
+2026-04-28 17:46:07 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path ''
+2026-04-28 17:46:07 [main] INFO  com.codegnan.SchoolmsApplication - Started SchoolmsApplication in 5.751 seconds (process running for 6.544)
+2026-04-28 17:46:08 [RMI TCP Connection(4)-127.0.0.1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-04-28 17:46:08 [RMI TCP Connection(4)-127.0.0.1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-04-28 17:46:08 [RMI TCP Connection(4)-127.0.0.1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 3 ms
+2026-04-28 17:46:39 [main] INFO  c.codegnan.SchoolmsApplicationTests - Starting SchoolmsApplicationTests using Java 17.0.16 with PID 3508 (started by Dilli Babu in D:\SpringBootParctices\schoolms)
+2026-04-28 17:46:39 [main] INFO  c.codegnan.SchoolmsApplicationTests - No active profile set, falling back to 1 default profile: "default"
+2026-04-28 17:46:41 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-04-28 17:46:41 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 102 ms. Found 4 JPA repository interfaces.
+2026-04-28 17:46:42 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-04-28 17:46:42 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.4.4.Final
+2026-04-28 17:46:42 [main] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-04-28 17:46:43 [main] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-04-28 17:46:43 [main] INFO  com.zaxxer.hikari.HikariDataSource - SchoolMSHikariPool - Starting...
+2026-04-28 17:46:43 [main] INFO  com.zaxxer.hikari.pool.HikariPool - SchoolMSHikariPool - Added connection com.mysql.cj.jdbc.ConnectionImpl@47e60b71
+2026-04-28 17:46:43 [main] INFO  com.zaxxer.hikari.HikariDataSource - SchoolMSHikariPool - Start completed.
+2026-04-28 17:46:43 [main] WARN  org.hibernate.orm.deprecation - HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-04-28 17:46:44 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-04-28 17:46:44 [main] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-04-28 17:46:45 [main] INFO  o.s.d.j.r.query.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-04-28 17:46:46 [main] WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-04-28 17:46:48 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 1 endpoint(s) beneath base path '/actuator'
+2026-04-28 17:46:48 [main] INFO  c.codegnan.SchoolmsApplicationTests - Started SchoolmsApplicationTests in 8.894 seconds (process running for 10.504)
+2026-04-28 17:46:50 [main] INFO  c.c.service.impl.StudentServiceImpl - Updating student with id: 1
+2026-04-28 17:46:50 [main] INFO  c.c.service.impl.StudentServiceImpl - Student updated successfully with id: 1
+2026-04-28 17:46:50 [main] INFO  c.c.service.impl.StudentServiceImpl - Attempting to delete student with id: 1
+2026-04-28 17:46:50 [main] INFO  c.c.service.impl.StudentServiceImpl - Student with id 1 deleted successfully
+2026-04-28 17:46:50 [main] INFO  c.c.service.impl.StudentServiceImpl - Creating new student: Bob Jones
+2026-04-28 17:46:50 [main] INFO  c.c.service.impl.StudentServiceImpl - Student created with id: 2
+2026-04-28 17:46:50 [main] INFO  c.c.service.impl.StudentServiceImpl - Attempting to delete student with id: 1
+2026-04-28 17:46:50 [main] INFO  o.s.t.c.s.AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [com.codegnan.controller.MarkControllerIntegrationTest]: MarkControllerIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-04-28 17:46:50 [main] INFO  o.s.b.t.c.SpringBootTestContextBootstrapper - Found @SpringBootConfiguration com.codegnan.SchoolmsApplication for test class com.codegnan.controller.MarkControllerIntegrationTest
+2026-04-28 17:46:50 [main] INFO  c.c.c.MarkControllerIntegrationTest - Starting MarkControllerIntegrationTest using Java 17.0.16 with PID 3508 (started by Dilli Babu in D:\SpringBootParctices\schoolms)
+2026-04-28 17:46:50 [main] INFO  c.c.c.MarkControllerIntegrationTest - The following 1 profile is active: "test"
+2026-04-28 17:46:51 [main] INFO  o.s.b.t.m.w.SpringBootMockServletContext - Initializing Spring TestDispatcherServlet ''
+2026-04-28 17:46:51 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Initializing Servlet ''
+2026-04-28 17:46:51 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Completed initialization in 2 ms
+2026-04-28 17:46:51 [main] INFO  c.c.c.MarkControllerIntegrationTest - Started MarkControllerIntegrationTest in 1.066 seconds (process running for 13.776)
+2026-04-28 17:46:51 [main] WARN  c.c.e.GlobalExceptionHandler - Validation failed on /api/marks: Score must not exceed 100.
+2026-04-28 17:46:51 [main] INFO  c.codegnan.controller.MarkController - GET /api/marks — filters: studentId=null, subjectId=null, examId=null, minScore=null
+2026-04-28 17:46:52 [main] INFO  c.codegnan.controller.MarkController - GET /api/marks/1
+2026-04-28 17:46:52 [main] INFO  c.codegnan.controller.MarkController - POST /api/marks
+2026-04-28 17:46:52 [main] WARN  c.c.e.GlobalExceptionHandler - Duplicate mark: A mark already exists for Student 1, Subject 1, Exam 1. - Path: /api/marks
+2026-04-28 17:46:52 [main] INFO  c.codegnan.controller.MarkController - GET /api/marks/999
+2026-04-28 17:46:52 [main] WARN  c.c.e.GlobalExceptionHandler - Resource not found: [MARK_NOT_FOUND] Mark with ID 999 does not exist. - Path: /api/marks/999
+2026-04-28 17:46:52 [main] INFO  c.codegnan.controller.MarkController - DELETE /api/marks/1
+2026-04-28 17:46:52 [main] INFO  c.codegnan.controller.MarkController - GET /api/marks — filters: studentId=1, subjectId=null, examId=null, minScore=null
+2026-04-28 17:46:52 [main] INFO  c.codegnan.controller.MarkController - POST /api/marks
+2026-04-28 17:46:52 [main] INFO  o.s.t.c.s.AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [com.codegnan.controller.StudentControllerIntegrationTest]: StudentControllerIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-04-28 17:46:52 [main] INFO  o.s.b.t.c.SpringBootTestContextBootstrapper - Found @SpringBootConfiguration com.codegnan.SchoolmsApplication for test class com.codegnan.controller.StudentControllerIntegrationTest
+2026-04-28 17:46:52 [main] INFO  c.c.c.StudentControllerIntegrationTest - Starting StudentControllerIntegrationTest using Java 17.0.16 with PID 3508 (started by Dilli Babu in D:\SpringBootParctices\schoolms)
+2026-04-28 17:46:52 [main] INFO  c.c.c.StudentControllerIntegrationTest - The following 1 profile is active: "test"
+2026-04-28 17:46:52 [main] INFO  o.s.b.t.m.w.SpringBootMockServletContext - Initializing Spring TestDispatcherServlet ''
+2026-04-28 17:46:52 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Initializing Servlet ''
+2026-04-28 17:46:52 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Completed initialization in 2 ms
+2026-04-28 17:46:52 [main] INFO  c.c.c.StudentControllerIntegrationTest - Started StudentControllerIntegrationTest in 0.408 seconds (process running for 14.7)
+2026-04-28 17:46:52 [main] INFO  c.c.controller.StudentController - DELETE /api/students/1
+2026-04-28 17:46:52 [main] INFO  c.c.controller.StudentController - GET /api/students
+2026-04-28 17:46:52 [main] INFO  c.c.controller.StudentController - POST /api/students
+2026-04-28 17:46:52 [main] INFO  c.c.controller.StudentController - PUT /api/students/1
+2026-04-28 17:46:52 [main] INFO  c.c.controller.StudentController - GET /api/students/1
+2026-04-28 17:46:52 [main] INFO  c.c.controller.StudentController - GET /api/students/99
+2026-04-28 17:46:52 [main] WARN  c.c.e.GlobalExceptionHandler - Resource not found: [STUDENT_NOT_FOUND] Student with ID 99 does not exist. - Path: /api/students/99
+2026-04-28 17:46:52 [main] WARN  c.c.e.GlobalExceptionHandler - Validation failed on /api/students: FirstName is required and must not be blank.
+2026-04-28 17:46:52 [SpringApplicationShutdownHook] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-04-28 17:46:52 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - SchoolMSHikariPool - Shutdown initiated...
+2026-04-28 17:46:52 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - SchoolMSHikariPool - Shutdown completed.
+2026-04-28 17:48:39 [http-nio-8080-exec-2] WARN  c.c.e.GlobalExceptionHandler - Validation failed on /api/marks: subjectId is requred; examId is requred; Score is requred
+2026-04-28 17:49:48 [http-nio-8080-exec-5] INFO  c.codegnan.controller.MarkController - POST /api/marks
+2026-04-28 17:49:48 [http-nio-8080-exec-5] DEBUG org.hibernate.SQL - 
+    select
+        s1_0.student_id,
+        s1_0.enrollment_year,
+        s1_0.first_name,
+        s1_0.last_name 
+    from
+        student s1_0 
+    where
+        s1_0.student_id=?
+2026-04-28 17:49:48 [http-nio-8080-exec-5] WARN  c.c.e.GlobalExceptionHandler - Resource not found: [STUDENT_NOT_FOUND] Student with id 4 does not exist - Path: /api/marks
+2026-04-28 17:49:54 [http-nio-8080-exec-6] INFO  c.codegnan.controller.MarkController - GET /api/marks — filters: studentId=null, subjectId=null, examId=null, minScore=null
+2026-04-28 17:49:54 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL - 
+    select
+        m1_0.mark_id,
+        m1_0.exam_id,
+        e1_0.exam_id,
+        e1_0.exam_date,
+        e1_0.exam_name,
+        m1_0.score,
+        m1_0.student_id,
+        s1_0.student_id,
+        s1_0.enrollment_year,
+        s1_0.first_name,
+        s1_0.last_name,
+        m1_0.subject_id,
+        s2_0.subject_id,
+        s2_0.subject_name 
+    from
+        marks m1_0 
+    join
+        student s1_0 
+            on s1_0.student_id=m1_0.student_id 
+    join
+        subject s2_0 
+            on s2_0.subject_id=m1_0.subject_id 
+    join
+        exams e1_0 
+            on e1_0.exam_id=m1_0.exam_id 
+    where
+        (
+            ? is null 
+            or s1_0.student_id=?
+        ) 
+        and (
+            ? is null 
+            or s2_0.subject_id=?
+        ) 
+        and (
+            ? is null 
+            or e1_0.exam_id=?
+        ) 
+        and (
+            ? is null 
+            or m1_0.score>=?
+        )
+2026-04-28 17:53:14 [main] INFO  com.codegnan.SchoolmsApplication - Starting SchoolmsApplication using Java 17.0.16 with PID 23220 (D:\SpringBootParctices\schoolms\target\classes started by Dilli Babu in D:\SpringBootParctices\schoolms)
+2026-04-28 17:53:14 [main] INFO  com.codegnan.SchoolmsApplication - No active profile set, falling back to 1 default profile: "default"
+2026-04-28 17:53:16 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-04-28 17:53:16 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 69 ms. Found 4 JPA repository interfaces.
+2026-04-28 17:53:16 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-04-28 17:53:16 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-04-28 17:53:16 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.20]
+2026-04-28 17:53:16 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-04-28 17:53:16 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 2097 ms
+2026-04-28 17:53:17 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-04-28 17:53:17 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.4.4.Final
+2026-04-28 17:53:17 [main] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-04-28 17:53:17 [main] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-04-28 17:53:17 [main] INFO  com.zaxxer.hikari.HikariDataSource - SchoolMSHikariPool - Starting...
+2026-04-28 17:53:18 [main] INFO  com.zaxxer.hikari.pool.HikariPool - SchoolMSHikariPool - Added connection com.mysql.cj.jdbc.ConnectionImpl@6ff8e744
+2026-04-28 17:53:18 [main] INFO  com.zaxxer.hikari.HikariDataSource - SchoolMSHikariPool - Start completed.
+2026-04-28 17:53:18 [main] WARN  org.hibernate.orm.deprecation - HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-04-28 17:53:19 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-04-28 17:53:19 [main] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-04-28 17:53:19 [main] INFO  o.s.d.j.r.query.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-04-28 17:53:20 [main] WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-04-28 17:53:21 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 1 endpoint(s) beneath base path '/actuator'
+2026-04-28 17:53:21 [main] WARN  o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'webServerStartStop'
+2026-04-28 17:53:21 [main] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-04-28 17:53:21 [main] INFO  com.zaxxer.hikari.HikariDataSource - SchoolMSHikariPool - Shutdown initiated...
+2026-04-28 17:53:21 [main] INFO  com.zaxxer.hikari.HikariDataSource - SchoolMSHikariPool - Shutdown completed.
+2026-04-28 17:53:21 [main] INFO  o.s.b.a.l.ConditionEvaluationReportLogger - 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-04-28 17:53:21 [main] ERROR o.s.b.d.LoggingFailureAnalysisReporter - 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Web server failed to start. Port 8080 was already in use.
+
+Action:
+
+Identify and stop the process that's listening on port 8080 or configure this application to listen on another port.
+
+2026-04-28 17:53:40 [RMI TCP Connection(14)-127.0.0.1] INFO  o.s.b.a.SpringApplicationAdminMXBeanRegistrar$SpringApplicationAdmin - Application shutdown requested.
+2026-04-28 17:53:40 [RMI TCP Connection(14)-127.0.0.1] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-04-28 17:53:40 [RMI TCP Connection(14)-127.0.0.1] INFO  com.zaxxer.hikari.HikariDataSource - SchoolMSHikariPool - Shutdown initiated...
+2026-04-28 17:53:40 [RMI TCP Connection(14)-127.0.0.1] INFO  com.zaxxer.hikari.HikariDataSource - SchoolMSHikariPool - Shutdown completed.
+2026-04-28 17:53:48 [main] INFO  com.codegnan.SchoolmsApplication - Starting SchoolmsApplication using Java 17.0.16 with PID 17928 (D:\SpringBootParctices\schoolms\target\classes started by Dilli Babu in D:\SpringBootParctices\schoolms)
+2026-04-28 17:53:48 [main] INFO  com.codegnan.SchoolmsApplication - No active profile set, falling back to 1 default profile: "default"
+2026-04-28 17:53:49 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-04-28 17:53:49 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 61 ms. Found 4 JPA repository interfaces.
+2026-04-28 17:53:50 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-04-28 17:53:50 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-04-28 17:53:50 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.20]
+2026-04-28 17:53:50 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-04-28 17:53:50 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1768 ms
+2026-04-28 17:53:50 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-04-28 17:53:50 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.4.4.Final
+2026-04-28 17:53:50 [main] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-04-28 17:53:51 [main] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-04-28 17:53:51 [main] INFO  com.zaxxer.hikari.HikariDataSource - SchoolMSHikariPool - Starting...
+2026-04-28 17:53:51 [main] INFO  com.zaxxer.hikari.pool.HikariPool - SchoolMSHikariPool - Added connection com.mysql.cj.jdbc.ConnectionImpl@586486c
+2026-04-28 17:53:51 [main] INFO  com.zaxxer.hikari.HikariDataSource - SchoolMSHikariPool - Start completed.
+2026-04-28 17:53:51 [main] WARN  org.hibernate.orm.deprecation - HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-04-28 17:53:52 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-04-28 17:53:52 [main] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-04-28 17:53:52 [main] INFO  o.s.d.j.r.query.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-04-28 17:53:53 [main] WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-04-28 17:53:53 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 1 endpoint(s) beneath base path '/actuator'
+2026-04-28 17:53:54 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path ''
+2026-04-28 17:53:54 [main] INFO  com.codegnan.SchoolmsApplication - Started SchoolmsApplication in 5.844 seconds (process running for 6.523)
+2026-04-28 17:53:54 [RMI TCP Connection(4)-127.0.0.1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-04-28 17:53:54 [RMI TCP Connection(4)-127.0.0.1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-04-28 17:53:54 [RMI TCP Connection(4)-127.0.0.1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+2026-04-28 17:55:54 [main] INFO  c.codegnan.SchoolmsApplicationTests - Starting SchoolmsApplicationTests using Java 17.0.16 with PID 27668 (started by Dilli Babu in D:\SpringBootParctices\schoolms)
+2026-04-28 17:55:54 [main] INFO  c.codegnan.SchoolmsApplicationTests - No active profile set, falling back to 1 default profile: "default"
+2026-04-28 17:55:56 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-04-28 17:55:56 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 92 ms. Found 4 JPA repository interfaces.
+2026-04-28 17:55:57 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-04-28 17:55:57 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.4.4.Final
+2026-04-28 17:55:57 [main] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-04-28 17:55:57 [main] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-04-28 17:55:57 [main] INFO  com.zaxxer.hikari.HikariDataSource - SchoolMSHikariPool - Starting...
+2026-04-28 17:55:58 [main] INFO  com.zaxxer.hikari.pool.HikariPool - SchoolMSHikariPool - Added connection com.mysql.cj.jdbc.ConnectionImpl@148b6f95
+2026-04-28 17:55:58 [main] INFO  com.zaxxer.hikari.HikariDataSource - SchoolMSHikariPool - Start completed.
+2026-04-28 17:55:58 [main] WARN  org.hibernate.orm.deprecation - HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-04-28 17:55:59 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-04-28 17:55:59 [main] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-04-28 17:55:59 [main] INFO  o.s.d.j.r.query.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-04-28 17:56:01 [main] WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-04-28 17:56:02 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 1 endpoint(s) beneath base path '/actuator'
+2026-04-28 17:56:03 [main] INFO  c.codegnan.SchoolmsApplicationTests - Started SchoolmsApplicationTests in 9.023 seconds (process running for 10.767)
+2026-04-28 17:56:05 [main] INFO  c.c.service.impl.StudentServiceImpl - Updating student with id: 1
+2026-04-28 17:56:05 [main] INFO  c.c.service.impl.StudentServiceImpl - Student updated successfully with id: 1
+2026-04-28 17:56:05 [main] INFO  c.c.service.impl.StudentServiceImpl - Attempting to delete student with id: 1
+2026-04-28 17:56:05 [main] INFO  c.c.service.impl.StudentServiceImpl - Student with id 1 deleted successfully
+2026-04-28 17:56:05 [main] INFO  c.c.service.impl.StudentServiceImpl - Creating new student: Bob Jones
+2026-04-28 17:56:05 [main] INFO  c.c.service.impl.StudentServiceImpl - Student created with id: 2
+2026-04-28 17:56:05 [main] INFO  c.c.service.impl.StudentServiceImpl - Attempting to delete student with id: 1
+2026-04-28 17:56:05 [main] INFO  o.s.t.c.s.AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [com.codegnan.controller.MarkControllerIntegrationTest]: MarkControllerIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-04-28 17:56:05 [main] INFO  o.s.b.t.c.SpringBootTestContextBootstrapper - Found @SpringBootConfiguration com.codegnan.SchoolmsApplication for test class com.codegnan.controller.MarkControllerIntegrationTest
+2026-04-28 17:56:05 [main] INFO  c.c.c.MarkControllerIntegrationTest - Starting MarkControllerIntegrationTest using Java 17.0.16 with PID 27668 (started by Dilli Babu in D:\SpringBootParctices\schoolms)
+2026-04-28 17:56:05 [main] INFO  c.c.c.MarkControllerIntegrationTest - The following 1 profile is active: "test"
+2026-04-28 17:56:05 [main] INFO  o.s.b.t.m.w.SpringBootMockServletContext - Initializing Spring TestDispatcherServlet ''
+2026-04-28 17:56:05 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Initializing Servlet ''
+2026-04-28 17:56:05 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Completed initialization in 1 ms
+2026-04-28 17:56:05 [main] INFO  c.c.c.MarkControllerIntegrationTest - Started MarkControllerIntegrationTest in 0.516 seconds (process running for 13.335)
+2026-04-28 17:56:05 [main] WARN  c.c.e.GlobalExceptionHandler - Validation failed on /api/marks: Score must not exceed 100.
+2026-04-28 17:56:06 [main] INFO  c.codegnan.controller.MarkController - GET /api/marks — filters: studentId=null, subjectId=null, examId=null, minScore=null
+2026-04-28 17:56:06 [main] INFO  c.codegnan.controller.MarkController - GET /api/marks/1
+2026-04-28 17:56:06 [main] INFO  c.codegnan.controller.MarkController - POST /api/marks
+2026-04-28 17:56:06 [main] WARN  c.c.e.GlobalExceptionHandler - Duplicate mark: A mark already exists for Student 1, Subject 1, Exam 1. - Path: /api/marks
+2026-04-28 17:56:06 [main] INFO  c.codegnan.controller.MarkController - GET /api/marks/999
+2026-04-28 17:56:06 [main] WARN  c.c.e.GlobalExceptionHandler - Resource not found: [MARK_NOT_FOUND] Mark with ID 999 does not exist. - Path: /api/marks/999
+2026-04-28 17:56:06 [main] INFO  c.codegnan.controller.MarkController - DELETE /api/marks/1
+2026-04-28 17:56:06 [main] INFO  c.codegnan.controller.MarkController - GET /api/marks — filters: studentId=1, subjectId=null, examId=null, minScore=null
+2026-04-28 17:56:06 [main] INFO  c.codegnan.controller.MarkController - POST /api/marks
+2026-04-28 17:56:06 [main] INFO  o.s.t.c.s.AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [com.codegnan.controller.StudentControllerIntegrationTest]: StudentControllerIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-04-28 17:56:06 [main] INFO  o.s.b.t.c.SpringBootTestContextBootstrapper - Found @SpringBootConfiguration com.codegnan.SchoolmsApplication for test class com.codegnan.controller.StudentControllerIntegrationTest
+2026-04-28 17:56:06 [main] INFO  c.c.c.StudentControllerIntegrationTest - Starting StudentControllerIntegrationTest using Java 17.0.16 with PID 27668 (started by Dilli Babu in D:\SpringBootParctices\schoolms)
+2026-04-28 17:56:06 [main] INFO  c.c.c.StudentControllerIntegrationTest - The following 1 profile is active: "test"
+2026-04-28 17:56:06 [main] INFO  o.s.b.t.m.w.SpringBootMockServletContext - Initializing Spring TestDispatcherServlet ''
+2026-04-28 17:56:06 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Initializing Servlet ''
+2026-04-28 17:56:06 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Completed initialization in 1 ms
+2026-04-28 17:56:06 [main] INFO  c.c.c.StudentControllerIntegrationTest - Started StudentControllerIntegrationTest in 0.319 seconds (process running for 14.163)
+2026-04-28 17:56:06 [main] INFO  c.c.controller.StudentController - DELETE /api/students/1
+2026-04-28 17:56:06 [main] INFO  c.c.controller.StudentController - GET /api/students
+2026-04-28 17:56:06 [main] INFO  c.c.controller.StudentController - POST /api/students
+2026-04-28 17:56:06 [main] INFO  c.c.controller.StudentController - PUT /api/students/1
+2026-04-28 17:56:06 [main] INFO  c.c.controller.StudentController - GET /api/students/1
+2026-04-28 17:56:06 [main] INFO  c.c.controller.StudentController - GET /api/students/99
+2026-04-28 17:56:06 [main] WARN  c.c.e.GlobalExceptionHandler - Resource not found: [STUDENT_NOT_FOUND] Student with ID 99 does not exist. - Path: /api/students/99
+2026-04-28 17:56:06 [main] WARN  c.c.e.GlobalExceptionHandler - Validation failed on /api/students: FirstName is required and must not be blank.
+2026-04-28 17:56:06 [SpringApplicationShutdownHook] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-04-28 17:56:06 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - SchoolMSHikariPool - Shutdown initiated...
+2026-04-28 17:56:06 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - SchoolMSHikariPool - Shutdown completed.
